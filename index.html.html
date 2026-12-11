@@ -1,0 +1,307 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<title>Hemanth Kumar R | AI &amp; Data Science</title>
+<meta name="claude:search" content="Personal portfolio of Hemanth Kumar R, an AI and Data Science master's student in Chennai. Shows an interactive walkthrough of his RAG document Q&amp;A project, work experience, projects, skills, education and contact links. Deep purple and yellow design with light and dark themes.">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<meta name="description" content="Portfolio of Hemanth Kumar R: Generative AI, RAG and data science.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wght@12..96,500;12..96,700;12..96,800&family=Inter:wght@400;500;600&display=swap" rel="stylesheet">
+<style>
+:root{
+  --bg:#1d0228;--surface:#280436;--surface2:#340a45;--line:#4a2060;
+  --text:#f6effa;--muted:#bba9c9;--ink:#FFCC00;--fill:#FFCC00;--on-fill:#280436;
+  --display:'Bricolage Grotesque','Segoe UI',system-ui,sans-serif;
+  --body:'Inter','Segoe UI',system-ui,-apple-system,sans-serif;
+  color-scheme:dark;
+  box-sizing:border-box;padding-top:env(safe-area-inset-top,0px);padding-bottom:env(safe-area-inset-bottom,0px);
+}
+@media (prefers-color-scheme:dark){:root:not([data-theme="light"]){color-scheme:dark}}
+@media (prefers-color-scheme:light){
+  :root:not([data-theme="dark"]){
+    --bg:#fbf7fd;--surface:#ffffff;--surface2:#f2e9f7;--line:#dccbe6;
+    --text:#280436;--muted:#5f4a70;--ink:#280436;color-scheme:light}
+}
+:root[data-theme="light"]{--bg:#fbf7fd;--surface:#ffffff;--surface2:#f2e9f7;--line:#dccbe6;--text:#280436;--muted:#5f4a70;--ink:#280436;color-scheme:light}
+:root[data-theme="dark"]{--bg:#1d0228;--surface:#280436;--surface2:#340a45;--line:#4a2060;--text:#f6effa;--muted:#bba9c9;--ink:#FFCC00;color-scheme:dark}
+html{scroll-padding-top:calc(env(safe-area-inset-top,0px) + 70px);scroll-behavior:smooth;height:100%}
+*{box-sizing:border-box}
+body{margin:0;background:var(--bg);color:var(--text);font:400 1rem/1.65 var(--body);min-height:100%;-webkit-font-smoothing:antialiased}
+body::before{content:"";position:fixed;inset:0 0 auto;height:env(safe-area-inset-top,0px);background:var(--bg);z-index:30}
+a{color:inherit}
+:focus-visible{outline:3px solid var(--fill);outline-offset:3px;border-radius:6px}
+h1,h2,h3{font-family:var(--display);line-height:1.1;margin:0;letter-spacing:-.02em}
+.wrap{max-width:1040px;margin:0 auto;padding:0 24px}
+header.nav{position:sticky;top:env(safe-area-inset-top,0px);z-index:20;background:color-mix(in srgb,var(--bg) 88%,transparent);backdrop-filter:blur(10px);border-bottom:1px solid var(--line)}
+.nav .wrap{display:flex;align-items:center;justify-content:space-between;height:60px;gap:12px}
+.logo{font:800 1.15rem var(--display);text-decoration:none}
+.logo b{color:var(--ink)}
+nav ul{display:flex;gap:4px;list-style:none;margin:0;padding:0}
+nav a{display:block;padding:8px 12px;border-radius:999px;text-decoration:none;color:var(--muted);font-size:.93rem;font-weight:500;transition:.2s}
+nav a:hover,nav a.on{color:var(--text);background:var(--surface2)}
+.tools{display:flex;gap:8px;align-items:center}
+button{font:inherit;cursor:pointer}
+.icon-btn{width:40px;height:40px;border-radius:50%;border:1px solid var(--line);background:var(--surface);color:var(--text);display:grid;place-items:center}
+#menu{display:none}
+.btn{display:inline-flex;align-items:center;gap:8px;padding:12px 22px;border-radius:999px;font-weight:600;text-decoration:none;border:1.5px solid var(--line);color:var(--text);background:transparent;transition:transform .2s,background .2s}
+.btn:hover{transform:translateY(-2px);background:var(--surface2)}
+.btn.primary{background:var(--fill);color:var(--on-fill);border-color:var(--fill)}
+.btn.primary:hover{background:var(--fill);filter:brightness(1.06)}
+section{padding:84px 0 20px}
+h2{font-size:clamp(1.9rem,4vw,2.6rem);margin-bottom:12px}
+.lead{color:var(--muted);max-width:60ch;margin:0 0 36px}
+/* hero */
+.hero{padding-top:64px;display:grid;grid-template-columns:1.05fr 1fr;gap:44px;align-items:center}
+.hero h1{font-size:clamp(2.6rem,7vw,4.6rem);font-weight:800}
+.hero h1 span{display:block;color:var(--ink)}
+.hero p{color:var(--muted);font-size:1.1rem;max-width:46ch;margin:20px 0 28px}
+.cta{display:flex;flex-wrap:wrap;gap:12px}
+.meta{margin-top:28px;color:var(--muted);font-size:.92rem;display:flex;gap:18px;flex-wrap:wrap}
+.meta i{font-style:normal;display:inline-block;width:8px;height:8px;border-radius:50%;background:var(--fill);margin-right:8px}
+/* pipeline demo */
+.demo{background:var(--surface);border:1px solid var(--line);border-radius:20px;padding:22px;box-shadow:0 20px 50px -25px rgba(0,0,0,.5)}
+.demo h3{font-size:1.1rem;margin-bottom:4px}
+.demo small{color:var(--muted);display:block;margin-bottom:14px}
+.chips{display:flex;flex-wrap:wrap;gap:8px;margin-bottom:14px}
+.chip{border:1px solid var(--line);background:var(--bg);color:var(--text);padding:7px 13px;border-radius:999px;font-size:.86rem}
+.chip[aria-pressed="true"]{background:var(--fill);color:var(--on-fill);border-color:var(--fill);font-weight:600}
+.steps{display:grid;grid-template-columns:repeat(4,1fr);gap:8px;margin:16px 0}
+.step{border:1px solid var(--line);border-radius:12px;padding:10px 8px;font-size:.78rem;text-align:center;color:var(--muted);transition:.35s;background:var(--bg)}
+.step b{display:block;font-family:var(--display);font-size:.95rem;color:var(--text)}
+.step.on{border-color:var(--fill);background:color-mix(in srgb,var(--fill) 16%,transparent);color:var(--text);transform:translateY(-3px)}
+.rank{list-style:none;margin:0;padding:0;min-height:128px}
+.rank li{display:flex;justify-content:space-between;gap:10px;font-size:.84rem;padding:7px 10px;border-radius:8px;background:var(--bg);margin-bottom:5px;animation:in .4s both}
+.rank li em{font-style:normal;color:var(--ink);font-weight:600;white-space:nowrap}
+.answer{border-left:3px solid var(--fill);padding:4px 0 4px 12px;margin-top:10px;min-height:68px;font-size:.92rem}
+.run{width:100%;margin-top:12px;justify-content:center}
+@keyframes in{from{opacity:0;transform:translateX(-8px)}to{opacity:1;transform:none}}
+/* about */
+.about{display:grid;grid-template-columns:1.4fr 1fr;gap:40px}
+.facts{display:grid;gap:12px;align-content:start}
+.fact{background:var(--surface);border:1px solid var(--line);border-radius:14px;padding:16px 18px}
+.fact strong{display:block;font:700 1.5rem var(--display);color:var(--ink)}
+.fact span{color:var(--muted);font-size:.9rem}
+/* timeline */
+.tl{border-left:2px solid var(--line);margin-left:6px;padding-left:28px;position:relative}
+.tl::before{content:"";position:absolute;left:-7px;top:6px;width:12px;height:12px;border-radius:50%;background:var(--fill)}
+.tl h3{font-size:1.25rem}
+.tl .when{color:var(--muted);font-size:.9rem;margin:2px 0 12px}
+.tl ul{margin:0;padding-left:18px;color:var(--muted)}
+.tl li{margin-bottom:6px}
+.tl li::marker{color:var(--ink)}
+/* projects */
+.grid{display:grid;grid-template-columns:repeat(2,1fr);gap:20px}
+.card{background:var(--surface);border:1px solid var(--line);border-radius:18px;padding:26px;display:flex;flex-direction:column;transition:transform .25s,border-color .25s}
+.card:hover{transform:translateY(-4px);border-color:var(--fill)}
+.card h3{font-size:1.35rem;margin-bottom:10px}
+.card p{color:var(--muted);margin:0 0 14px}
+.card ul{padding-left:18px;margin:0 0 18px;color:var(--muted);font-size:.95rem}
+.card ul li{margin-bottom:5px}
+.tags{display:flex;flex-wrap:wrap;gap:6px;margin-top:auto}
+.tag{font-size:.78rem;padding:4px 10px;border-radius:999px;background:var(--surface2);color:var(--text);border:1px solid var(--line)}
+/* skills */
+.skills{display:grid;grid-template-columns:repeat(3,1fr);gap:16px}
+.skill{background:var(--surface);border:1px solid var(--line);border-radius:16px;padding:20px}
+.skill h3{font-size:1.02rem;margin-bottom:12px}
+/* education */
+.edu{display:grid;grid-template-columns:repeat(2,1fr);gap:20px}
+.edu .card:hover{transform:none}
+.edu .score{font:800 2rem var(--display);color:var(--ink)}
+/* contact */
+.contact{background:var(--surface);border:1px solid var(--line);border-radius:24px;padding:44px 32px;text-align:center;margin-bottom:56px}
+.contact p{color:var(--muted);margin:10px auto 24px;max-width:48ch}
+.contact .cta{justify-content:center}
+footer{text-align:center;color:var(--muted);font-size:.86rem;padding:0 24px 32px}
+.reveal{opacity:1}
+@media (max-width:860px){
+  .hero,.about,.grid,.edu{grid-template-columns:1fr}
+  .skills{grid-template-columns:1fr 1fr}
+  #menu{display:grid}
+  nav{position:absolute;left:0;right:0;top:100%;background:var(--bg);border-bottom:1px solid var(--line);display:none}
+  nav.open{display:block}
+  nav ul{flex-direction:column;padding:10px 24px 16px}
+}
+@media (max-width:520px){.skills{grid-template-columns:1fr}.steps{grid-template-columns:repeat(2,1fr)}section{padding-top:64px}}
+@media (prefers-reduced-motion:reduce){*{animation:none!important;transition:none!important;scroll-behavior:auto!important}}
+</style>
+</head>
+<body>
+<header class="nav"><div class="wrap">
+  <a class="logo" href="#top">Hemanth<b>.</b>R</a>
+  <nav id="nav" aria-label="Main"><ul>
+    <li><a href="#about">About</a></li><li><a href="#experience">Experience</a></li><li><a href="#projects">Projects</a></li>
+    <li><a href="#skills">Skills</a></li><li><a href="#education">Education</a></li><li><a href="#contact">Contact</a></li>
+  </ul></nav>
+  <div class="tools">
+    <button class="icon-btn" id="theme" aria-label="Switch between light and dark theme">◐</button>
+    <button class="icon-btn" id="menu" aria-label="Open menu" aria-expanded="false">☰</button>
+  </div>
+</div></header>
+
+<main id="top">
+<div class="wrap hero">
+  <div>
+    <h1>Hemanth Kumar R <span>builds AI that answers from your documents.</span></h1>
+    <p>AI and Data Science master’s student and software developer. I build Generative AI applications with LLMs, hybrid retrieval and RAG, and automate enterprise workflows with Zoho Creator.</p>
+    <div class="cta">
+      <a class="btn primary" href="#projects">See my projects</a>
+      <a class="btn" href="https://github.com/HemanthKumar-R-github" target="_blank" rel="noopener">GitHub profile</a>
+    </div>
+    <div class="meta"><span><i></i>Chennai, Tamil Nadu</span><span><i></i>Open to fresher AI/ML and data roles</span></div>
+  </div>
+  <div class="demo" aria-live="polite">
+    <h3>How RAGDoc AI answers a question</h3>
+    <small>Illustrative walkthrough of my retrieval pipeline. Pick a question and run it.</small>
+    <div class="chips" id="chips"></div>
+    <div class="steps" id="steps">
+      <div class="step"><b>Dense</b>FAISS + MiniLM</div>
+      <div class="step"><b>Sparse</b>BM25</div>
+      <div class="step"><b>Fuse</b>RRF, top 5</div>
+      <div class="step"><b>Generate</b>Groq, temp 0.1</div>
+    </div>
+    <ul class="rank" id="rank"></ul>
+    <div class="answer" id="answer">Your answer appears here, grounded in the retrieved passages.</div>
+    <button class="btn primary run" id="run">Run pipeline</button>
+  </div>
+</div>
+
+<section id="about"><div class="wrap">
+  <h2>About me</h2>
+  <div class="about">
+    <div>
+      <p class="lead" style="max-width:none">I’m an M.Tech student in Artificial Intelligence and Data Science at SIMATS Engineering, and I’ve been shipping real software alongside my degree. My work sits where language models meet reliable engineering: retrieval that finds the right passage, answers that stay grounded, and evaluation that shows whether it worked.</p>
+      <p class="lead" style="max-width:none">I also build business applications on Zoho Creator, turning manual approval chains into automated workflows people actually use. I’m looking for a fresher role in AI/ML or data science where I can keep building and learning.</p>
+    </div>
+    <div class="facts">
+      <div class="fact"><strong>Top-5</strong><span>passages retrieved per query with hybrid search</span></div>
+      <div class="fact"><strong>83 / 100</strong><span>CGPA in my M.Tech program</span></div>
+      <div class="fact"><strong>2027</strong><span>M.Tech graduation year</span></div>
+    </div>
+  </div>
+</div></section>
+
+<section id="experience"><div class="wrap">
+  <h2>Experience</h2>
+  <p class="lead">Hands-on internship work building internal tools used by real teams.</p>
+  <div class="tl">
+    <h3>Software Developer Intern</h3>
+    <div class="when">ITK Education Services, Chennai · Feb 2026 to May 2026</div>
+    <ul>
+      <li>Built custom enterprise applications and automated complex business workflows with Deluge scripting in Zoho Creator.</li>
+      <li>Designed and deployed a centralized IT Asset Management System that improved inventory tracking, asset lifecycle monitoring and resource allocation.</li>
+      <li>Worked with stakeholders to streamline operations through workflow automation and custom applications.</li>
+    </ul>
+  </div>
+</div></section>
+
+<section id="projects"><div class="wrap">
+  <h2>Projects</h2>
+  <p class="lead">Two projects that show both sides of my work: AI systems and business automation.</p>
+  <div class="grid">
+    <article class="card">
+      <h3>RAGDoc AI</h3>
+      <p>Upload a PDF and ask questions. You get accurate answers drawn from the document itself.</p>
+      <ul>
+        <li>Dense retrieval with FAISS and all-MiniLM-L6-v2 embeddings, sparse retrieval with BM25, combined through Reciprocal Rank Fusion.</li>
+        <li>Returns the top 5 most relevant passages for each query.</li>
+        <li>Generates answers with Groq (openai/gpt-oss-20b, temperature 0.1) for grounded, low-variance responses.</li>
+        <li>Measured answer quality and retrieval performance with RAGAS.</li>
+      </ul>
+      <div class="tags"><span class="tag">Python</span><span class="tag">FAISS</span><span class="tag">BM25</span><span class="tag">Groq</span><span class="tag">RAGAS</span></div>
+    </article>
+    <article class="card">
+      <h3>IT Asset Request &amp; Approval System</h3>
+      <p>One place for employees to request laptops, monitors, software and other IT assets.</p>
+      <ul>
+        <li>Request form covering every asset type.</li>
+        <li>Multi-level approval workflows for managers and the IT team.</li>
+        <li>Dashboards for requests, approvals, pending items and allocation status.</li>
+      </ul>
+      <div class="tags"><span class="tag">Zoho Creator</span><span class="tag">Deluge</span><span class="tag">Forms</span></div>
+    </article>
+  </div>
+  <p style="margin-top:22px"><a class="btn" href="https://github.com/HemanthKumar-R-github" target="_blank" rel="noopener">More on GitHub</a></p>
+</div></section>
+
+<section id="skills"><div class="wrap">
+  <h2>Skills</h2>
+  <p class="lead">The tools I use to build, test and ship.</p>
+  <div class="skills">
+    <div class="skill"><h3>Languages</h3><div class="tags"><span class="tag">Python</span><span class="tag">SQL</span><span class="tag">JavaScript</span><span class="tag">C</span><span class="tag">C++</span></div></div>
+    <div class="skill"><h3>Generative AI and LLMs</h3><div class="tags"><span class="tag">RAG</span><span class="tag">LLMs</span><span class="tag">Groq API</span><span class="tag">LangChain</span><span class="tag">Ollama</span><span class="tag">Sentence Transformers</span><span class="tag">RAGAS</span></div></div>
+    <div class="skill"><h3>Information retrieval</h3><div class="tags"><span class="tag">Dense retrieval</span><span class="tag">BM25</span><span class="tag">Hybrid search</span><span class="tag">RRF</span><span class="tag">FAISS</span></div></div>
+    <div class="skill"><h3>Machine learning and data</h3><div class="tags"><span class="tag">Machine learning</span><span class="tag">Data analytics</span><span class="tag">Scikit-learn</span><span class="tag">Pandas</span><span class="tag">NumPy</span></div></div>
+    <div class="skill"><h3>Visualization</h3><div class="tags"><span class="tag">Power BI</span><span class="tag">Matplotlib</span><span class="tag">Seaborn</span><span class="tag">Excel</span></div></div>
+    <div class="skill"><h3>Backend, low-code and tools</h3><div class="tags"><span class="tag">FastAPI</span><span class="tag">Streamlit</span><span class="tag">Zoho Creator</span><span class="tag">SQLite</span><span class="tag">GitHub</span></div></div>
+  </div>
+</div></section>
+
+<section id="education"><div class="wrap">
+  <h2>Education</h2>
+  <div class="edu" style="margin-top:28px">
+    <div class="card"><h3>M.Tech, Artificial Intelligence and Data Science</h3><p>SIMATS Engineering · 2025 to 2027</p><div class="score">83 / 100</div><p style="margin:0">CGPA</p></div>
+    <div class="card"><h3>B.Tech, Artificial Intelligence and Data Science</h3><p>Vel Tech High Tech Engineering College · 2021 to 2025</p><div class="score">7.38 / 10</div><p style="margin:0">CGPA</p></div>
+  </div>
+</div></section>
+
+<section id="contact"><div class="wrap">
+  <div class="contact">
+    <h2>Let’s work together</h2>
+    <p>I’m looking for fresher AI/ML and data science roles. Send me an email or call, and I’ll reply quickly.</p>
+    <div class="cta">
+      <a class="btn primary" href="mailto:hemanthkumarcp7441@gmail.com">Email me</a>
+      <a class="btn" href="tel:+918925137023">+91 89251 37023</a>
+      <a class="btn" href="https://github.com/HemanthKumar-R-github" target="_blank" rel="noopener">GitHub</a>
+    </div>
+  </div>
+</div></section>
+</main>
+<footer>© 2026 Hemanth Kumar R</footer>
+
+<script>
+(function(){
+  var root=document.documentElement;
+  try{var t=localStorage.getItem('theme');if(t)root.setAttribute('data-theme',t)}catch(e){}
+  document.getElementById('theme').onclick=function(){
+    var cur=root.getAttribute('data-theme')||(matchMedia('(prefers-color-scheme:light)').matches?'light':'dark');
+    var nx=cur==='dark'?'light':'dark';root.setAttribute('data-theme',nx);
+    try{localStorage.setItem('theme',nx)}catch(e){}
+  };
+  var nav=document.getElementById('nav'),menu=document.getElementById('menu');
+  menu.onclick=function(){var o=nav.classList.toggle('open');menu.setAttribute('aria-expanded',o)};
+  nav.addEventListener('click',function(e){if(e.target.tagName==='A'){nav.classList.remove('open');menu.setAttribute('aria-expanded','false')}});
+  // active link on scroll
+  var links=[].slice.call(nav.querySelectorAll('a'));
+  if('IntersectionObserver' in window){
+    var io=new IntersectionObserver(function(es){es.forEach(function(en){if(en.isIntersecting){links.forEach(function(l){l.classList.toggle('on',l.getAttribute('href')==='#'+en.target.id)})}})},{rootMargin:'-45% 0px -50% 0px'});
+    document.querySelectorAll('section[id]').forEach(function(s){io.observe(s)});
+  }
+  // pipeline demo
+  var Q=[
+    {q:'What is the main finding?',r:[['Results, p.4','0.033'],['Abstract, p.1','0.031'],['Conclusion, p.9','0.029'],['Discussion, p.7','0.026'],['Method, p.3','0.021']],a:'The study reports the proposed method outperforms the baseline, with the largest gains shown in the results section.'},
+    {q:'Which dataset was used?',r:[['Dataset, p.3','0.034'],['Method, p.3','0.030'],['Setup, p.5','0.027'],['Appendix, p.12','0.023'],['Abstract, p.1','0.019']],a:'Experiments use the dataset described in section 3, with the train and test split listed in the experimental setup.'},
+    {q:'What are the limitations?',r:[['Limitations, p.10','0.035'],['Discussion, p.8','0.031'],['Conclusion, p.9','0.028'],['Future work, p.10','0.024'],['Results, p.6','0.020']],a:'The authors note a small evaluation set and limited domain coverage, and suggest broader testing as future work.'}
+  ];
+  var cur=0,busy=false,chips=document.getElementById('chips'),rank=document.getElementById('rank'),ans=document.getElementById('answer'),stepEls=[].slice.call(document.querySelectorAll('.step')),runBtn=document.getElementById('run');
+  var fast=matchMedia('(prefers-reduced-motion:reduce)').matches;
+  Q.forEach(function(x,i){
+    var b=document.createElement('button');b.className='chip';b.textContent=x.q;b.setAttribute('aria-pressed',i===0);
+    b.onclick=function(){if(busy)return;cur=i;[].slice.call(chips.children).forEach(function(c,j){c.setAttribute('aria-pressed',j===i)});reset()};
+    chips.appendChild(b);
+  });
+  function reset(){rank.innerHTML='';stepEls.forEach(function(s){s.classList.remove('on')});ans.textContent='Your answer appears here, grounded in the retrieved passages.'}
+  function wait(ms){return new Promise(function(r){setTimeout(r,fast?0:ms)})}
+  runBtn.onclick=async function(){
+    if(busy)return;busy=true;runBtn.textContent='Running…';reset();var d=Q[cur];
+    for(var i=0;i<3;i++){stepEls[i].classList.add('on');await wait(650)}
+    d.r.forEach(function(p,i){var li=document.createElement('li');li.style.animationDelay=(fast?0:i*90)+'ms';li.innerHTML='<span>'+(i+1)+'. '+p[0]+'</span><em>RRF '+p[1]+'</em>';rank.appendChild(li)});
+    await wait(700);stepEls[3].classList.add('on');ans.textContent='';
+    for(var c=0;c<d.a.length;c++){ans.textContent+=d.a[c];if(!fast&&c%2===0)await wait(18)}
+    runBtn.textContent='Run again';busy=false;
+  };
+})();
+</script>
+</body>
+</html>
